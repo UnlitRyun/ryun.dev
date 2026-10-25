@@ -320,7 +320,19 @@ p {
   117px -12px #FFF, 117px -8px #FFF, 117px -4px #FFF, 117px 0 #FFF, 117px 4px #FFF, 117px 8px #FFF, 117px 12px #FFF, 117px 16px #FFF, 117px 20px #FFF, 117px 24px #FFF, 117px 28px #FFF,
   119px -12px #FFF, 119px -8px #FFF, 119px -4px #FFF, 119px 0 #FFF, 119px 4px #FFF, 119px 8px #FFF, 119px 12px #FFF, 119px 16px #FFF, 119px 20px #FFF, 119px 24px #FFF, 119px 28px #FFF,
   121px -12px #FFF, 121px -8px #FFF, 121px -4px #FFF, 121px 0 #FFF, 121px 4px #FFF, 121px 8px #FFF, 121px 12px #FFF, 121px 16px #FFF, 121px 20px #FFF, 121px 24px #FFF, 121px 28px #FFF,
-  123px -12px #FFF, 123px -8px #FFF, 123px -4px #FFF, 123px 0 #FFF, 123px 4px #FFF, 123px 8px #FFF, 123px 12px #FFF, 123px 16px #FFF, 123px 20px #FFF, 123px 24px #FFF, 123px 28px #FFF;
+  123px -12px #FFF, 123px -8px #FFF, 123px -4px #FFF, 123px 0 #FFF, 123px 4px #FFF, 123px 8px #FFF, 123px 12px #FFF, 123px 16px #FFF, 123px 20px #FFF, 123px 24px #FFF, 123px 28px #FFF,
+  /*e*/
+  126px 4px #FFF, 126px 8px #FFF, 126px 12px #FFF, 126px 16px #FFF, 126px 20px #FFF,
+  128px 3px #FFF, 128px 7px #FFF, 128px 12px #FFF, 128px 16px #FFF, 128px 20px #FFF, 128px 24px #FFF,
+  130px 1px #FFF, 130px 5px #FFF, 130px 12px #FFF, 130px 16px #FFF, 130px 23px #FFF, 130px 27px #FFF,
+  132px 0 #FFF, 132px 4px #FFF, 132px 12px #FFF, 132px 16px #FFF, 132px 23px #FFF, 132px 27px #FFF,
+  134px 0 #FFF, 134px 4px #FFF, 134px 12px #FFF, 134px 16px #FFF, 134px 24px #FFF, 134px 28px #FFF,
+  136px 0 #FFF, 136px 4px #FFF, 136px 12px #FFF, 136px 16px #FFF, 136px 24px #FFF, 136px 28px #FFF,
+  138px 0 #FFF, 138px 4px #FFF, 138px 12px #FFF, 138px 16px #FFF, 138px 24px #FFF, 138px 28px #FFF,
+  140px 0 #FFF, 140px 4px #FFF, 140px 12px #FFF, 140px 16px #FFF, 140px 24px #FFF, 140px 28px #FFF,
+  142px 2px #FFF, 142px 6px #FFF, 142px 12px #FFF, 142px 16px #FFF, 142px 23px #FFF, 142px 27px #FFF,
+  144px 2px #FFF, 144px 6px #FFF, 144px 12px #FFF, 144px 16px #FFF, 144px 23px #FFF, 144px 27px #FFF,
+  146px 4px #FFF, 146px 8px #FFF, 146px 12px #FFF, 146px 16px #FFF, 146px 23px #FFF, 146px 27px #FFF;
   animation: logoDust1Move 1.2s ease-out;
   animation-fill-mode: forwards;
 }
@@ -328,7 +340,7 @@ p {
 #logo-dust-2 {
   width: 1px;
   height: 1px;
-  background-color: transparent;
+  background-color: transparent; 
   /*r*/
   box-shadow: 11px 28px #FFF, 11px 32px #FFF, 11px 36px #FFF, 11px 40px #FFF, 11px 44px #FFF, 11px 48px #FFF, 11px 52px #FFF, 11px 56px #FFF,
   13px 28px #FFF, 13px 32px #FFF, 13px 36px #FFF, 13px 40px #FFF, 13px 44px #FFF, 13px 48px #FFF, 13px 52px #FFF, 13px 56px #FFF,
@@ -337,7 +349,7 @@ p {
   19px 31px #FFF, 19px 35px #FFF,
   21px 29px #FFF, 21px 33px #FFF,
   23px 28px #FFF, 23px 32px #FFF,
-  25px 28px #FFF, 25px 32px #FFF,
+  25px 28px #FFF, 25px 32px #FFF, 
   /*y*/
   28px 28px #FFF, 28px 32px #FFF, 28px 64px #FFF, 28px 68px #FFF,
   30px 28px #FFF, 30px 32px #FFF, 30px 36px #FFF, 30px 40px #FFF, 30px 64px #FFF, 30px 68px #FFF,
@@ -389,7 +401,19 @@ p {
   118px 28px #FFF, 118px 32px #FFF, 118px 36px #FFF, 118px 40px #FFF, 118px 44px #FFF, 118px 48px #FFF, 118px 52px #FFF, 118px 56px #FFF, 118px 60px #FFF, 118px 64px #FFF, 118px 68px #FFF,
   120px 28px #FFF, 120px 32px #FFF, 120px 36px #FFF, 120px 40px #FFF, 120px 44px #FFF, 120px 48px #FFF, 120px 52px #FFF, 120px 56px #FFF, 120px 60px #FFF, 120px 64px #FFF, 120px 68px #FFF,
   122px 28px #FFF, 122px 32px #FFF, 122px 36px #FFF, 122px 40px #FFF, 122px 44px #FFF, 122px 48px #FFF, 122px 52px #FFF, 122px 56px #FFF, 122px 60px #FFF, 122px 64px #FFF, 122px 68px #FFF,
-  124px 28px #FFF, 124px 32px #FFF, 124px 36px #FFF, 124px 40px #FFF, 124px 44px #FFF, 124px 48px #FFF, 124px 52px #FFF, 124px 56px #FFF, 124px 60px #FFF, 124px 64px #FFF, 124px 68px #FFF;
+  124px 28px #FFF, 124px 32px #FFF, 124px 36px #FFF, 124px 40px #FFF, 124px 44px #FFF, 124px 48px #FFF, 124px 52px #FFF, 124px 56px #FFF, 124px 60px #FFF, 124px 64px #FFF, 124px 68px #FFF, 
+  /*e*/
+  127px 44px #FFF, 127px 48px #FFF, 127px 52px #FFF, 127px 56px #FFF, 127px 60px #FFF,
+  129px 43px #FFF, 129px 47px #FFF, 129px 52px #FFF, 129px 56px #FFF, 129px 60px #FFF, 129px 64px #FFF,
+  131px 41px #FFF, 131px 45px #FFF, 131px 52px #FFF, 131px 56px #FFF, 131px 63px #FFF, 131px 67px #FFF,
+  133px 40px #FFF, 133px 44px #FFF, 133px 52px #FFF, 133px 56px #FFF, 133px 63px #FFF, 133px 67px #FFF,
+  135px 40px #FFF, 135px 44px #FFF, 135px 52px #FFF, 135px 56px #FFF, 135px 64px #FFF, 135px 68px #FFF,
+  137px 40px #FFF, 137px 44px #FFF, 137px 52px #FFF, 137px 56px #FFF, 137px 64px #FFF, 137px 68px #FFF,
+  139px 40px #FFF, 139px 44px #FFF, 139px 52px #FFF, 139px 56px #FFF, 139px 64px #FFF, 139px 68px #FFF,
+  141px 40px #FFF, 141px 44px #FFF, 141px 52px #FFF, 141px 56px #FFF, 141px 64px #FFF, 141px 68px #FFF,
+  143px 42px #FFF, 143px 46px #FFF, 143px 52px #FFF, 143px 56px #FFF, 143px 63px #FFF, 143px 67px #FFF,
+  145px 42px #FFF, 145px 46px #FFF, 145px 52px #FFF, 145px 56px #FFF, 145px 63px #FFF, 145px 67px #FFF,
+  147px 44px #FFF, 147px 48px #FFF, 147px 52px #FFF, 147px 56px #FFF, 147px 63px #FFF, 147px 67px #FFF;
   animation: logoDust2Move 1.2s ease-out;
   animation-fill-mode: forwards;
 }
